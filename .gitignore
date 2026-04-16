@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# 大容量ファイル（GitHub の 100MB制限対策）
+*.pdf
+*.xls
+*.xlsx
+*.docx
